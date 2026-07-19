@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>  
+     <link rel="stylesheet" href="style.css"> 
+     
+    <!-- Google Fonts: Preconnect -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Google Font: Syne -->
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,Wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body> 
+     
+    <!-- Background blobs --> 
+     <div class="blobs blobs-1"></div> 
+     <div class="blobs blobs-2"></div> 
+            <!-- Navbar --> 
+<nav> 
+    <div class="nav-logo">Asma </div> 
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button> 
+    <ul class="nav-links" id="nav-links"> 
+        <li> 
+             <a href="#home">Home</a>
+        </li>
+        <li> 
+             <a href="#about">About</a>
+        </li>
+        <li> 
+             <a href="#projects">Projects</a>
+        </li> 
+           <li> 
+             <a href="#experience">Experience</a>
+        </li> 
+        <li> 
+             <a href="#contact">Contact</a>
+        </li>
+    </ul>
+</nav> 
+ 
+<!-- Hero --> 
+ <section id="home" class="hero">  
+     <div class="hero-text"> 
+           <h1>I Design Websites <br>That<span class="highlight">Grow Your</span><br>Business</h1> 
+          <p class="hero-sub">Hi, i'm <strong style="color:var(--text)">Asma Abbasi:</strong><span id="typed-text"></span><span class="typed-cursor"></span></p> 
+          <div class="hero-btns"> 
+             <a href="#contact" class="btn-primary">Hire Me</a> 
+              <a href="resume.pdf" download class="btn-outline">Download Resume</a>
+          </div>
+     </div>  
+     <div class="hero-image-wrap"> 
+          <img src="Photo.jpg" alt="Image of Asma Abbasi" class="hero-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"> 
+          <div class="hero-avatar-fallback" style="display: none">AA</div>
+
+     </div>
+     
+
+ </section> 
+  
+ <!-- About -->
+ <section id="about" class="about"> 
+     <div class="about-img-wrap"> 
+          <img src="Photo.jpg" alt="img of Asma Abbasi" 
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"> 
+          <div class="about-img-placeholder" style="display:none;"></div> 
+          
+     </div> 
+     <div class="about-content-reveal"> 
+          <p class="section-label">Who i am</p> 
+          <h2 class="section-title">About Me</h2> 
+          <p>Hi,  I'm Asma Abbasi, a passionate web designer who loves crafting modern, responsive, and conversion-focused websites.I help businesses build a strong online presence  with clean, user-friendly designs.</p> 
+          <p>Focus  on delivering high-quality work, attention to detail, and designs that not only look great but also perform well. I'm a software Engineering student continuously sharpening my skills to become a professional frontend developer. </p> 
+          <div class="skills-grid"> 
+               <span class="skill-tag">HTML5</span> 
+               <span class="skill-tag">CSS3</span> 
+               <span class="skill-tag">JavaScript</span> 
+               <span class="skill-tag">Responsive Design</span> 
+               <span class="skill-tag">Node.js</span> 
+               <span class="skill-tag">Python</span> 
+               <span class="skill-tag">UI/UX Design</span>
+          </div>  
+           
+          <a href=" Asma's Resume" download class="btn-primary">Download Resume</a>
+     </div>
+     
+ </section> 
+  
+ <!-- Projects --> 
+     <section id="projects" class="projects">  
+          <div class="project-header-reveal"> 
+               <p class="section-label">My Work</p> 
+               <h2 class="section-title">Featured  Projects</h2> 
+               <p class="section-subtitle">A selection of websites I've designed and built for real clients. </p>
+          </div> 
+           
+          <div class="projects-grid"> 
+               <div class="project-card-reveal"> 
+                    <div class="project-img-wrap"> 
+                         <img src="tony.png" alt="tony Restaurant Website"
+                         onerror="this.style.display='none'; this.closest('.project-img-wrap').innerHTML='<div class=\'project-img-placeholder\'></div>'"> 
+                         <div class="project-body"> 
+                              <h1>Restaurant website</h1>  
+                              <p>Modern and responsive website for a food business - built to attract customers and drive reservations. </p> 
+                              <a href="https://tony.shafiqdesign.site/" class="btn-primary" target="_blank" rel="noopener">View Live</a>
+                         </div>
+                    </div>   
+                     
+               </div> 
+          </div>         
+                      
+                    <!-- Saut website -->
+                    <div class="project-card-reveal"> 
+                      <div class="project-img-wrap"> 
+                         <img src="saut.png" alt="Quran Learning  Website"
+                         onerror="this.style.display='none'; this.closest('.project-img-wrap').innerHTML='<div class=\'project-img-placeholder\'></div>'"> 
+                         <div class="project-body"> 
+                              <h3>Quran Learning  Website</h3>  
+                              <p>Elegant Islamic education platform with a calm, structured layout designed for focused learning. </p> 
+                              <a href="https://saut-ul-Quran.org/" class="btn-primary" target="_blank" rel="noopener">View Live</a>
+                         </div>
+                      </div> 
+                     
+                    </div> 
+                    
+           
+          </section> 
+  
+<!-- Experience --> 
+     <section id="experience" class="experience">  
+          <div class="experience-header reveal "> 
+               <p class="section-label">Background</p> 
+               <h2 class="section-title">My Journey</h2> 
+               <p class="section-subtitle">How I got here and what I've been building along the way.</p>
+          </div> 
+           
+          <div class="timeline"> 
+                
+               <div class="timeline-items reveal"> 
+                    <div class="timeline-date">2024-Present</div> 
+                    <h3>Web Designer</h3> 
+                    <p>Designing modern, responsive websites using HTML, CSS, and JavaScript. Focused on clean UI, strong UX, and delivering real results for clients.</p>
+               </div>   
+                 
+               
+               <div class="timeline-items reveal"> 
+                    <div class="timeline-date">2024-2025</div> 
+                    <h3>Freelance Learning Journey</h3> 
+                    <p>Dedicated to learning web design, building real-world projects, and continuously improving skills in frontend development and design systems.</p>
+               </div>  
+                 
+
+               <div class="timeline-items reveal"> 
+                    <div class="timeline-date">2025-Present</div> 
+                    <h3>Software Engineering Student</h3> 
+                    <p>Studying core concepts of programming, Software design, and problem solving - laying the foundation for a career in tech.</p>
+               </div>  
+          </div>
+           
+     </section>   
+      
+     <!-- contact --> 
+       <section id="contact" class="contact">   
+          <div class="contact-header reveal"> 
+               <p class="section-label">Get In Touch</p> 
+               <h2 class="section-title">Let's Work Together</h2> 
+               <p class="section-subtitle">Have a project in mind? Let's build something amazing.</p> 
+          </div> 
+           
+          <div class="contact-container"> 
+              <div class="contact-info reveal"> 
+               <h3>Contact Info</h3> 
+               <p>I'm currently available for freelance projects. Whether you need a new  website or a redesign, let's build something great together.</p>
+              </div> 
+               
+              
+              <div class="Contact details"> 
+                <div class="contact-icon"></div>  
+                <div>
+                
+                 <div style="font-size: 13px;color: var(--muted);margin-bottom: 2px;">Email</div>  
+                 <a href="mailto:BC240206166ana@vu.edu.pk">BC240206166ana@vu.edu.pk</a>
+                 </div> 
+              </div>  
+               
+               <div class="contact-details"> 
+                <div class="contact-icon">
+                 <i class="fa-solid fa-envelope"></i>
+                </div>
+                
+                
+                 <div style="font-size: 13px;color: var(--muted);margin-bottom: 2px;">Location</div>  
+                 <span style="font-size:15px;">Pakistan</span>
+                 </div> 
+              </div>
+           
+          </div>   
+          <form class="contact-form reveal" id="contact-form"> 
+               <input type="text" name="name" placeholder="Your name"required> 
+               <input type="email" name="email" placeholder="Your email"required> 
+               <textarea name="message" placeholder="Your message" rows="5"required></textarea> 
+               <button type="submit" class="btn-primary" id="submit-btn">Send Message</button>
+          </form> 
+
+       </section> 
+        <!-- Footer -->
+       <footer> 
+          <div class="footer-brand"> 
+               <h2>Asma Abbasi</h2> 
+               <p>Web Designer & Future Developer</p>
+          </div> 
+           
+          <div class="footer-socials"> 
+               <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener" class="social-link" title="linkedin"> 
+               <i class="fa-brands fa-linkedin"></i> 
+              </a>
+          </div> 
+          <p class="footer-copy">© 2026 Asma Abbasi. All Rights Reserved.</p> 
+
+       </footer> 
+        
+       <!-- Scroll to top --> 
+        <button id="topbtn" title="Back to Top">
+            <!-- <span class="material-symbols-outlined">
+               arrow-up-ward --> 
+               <i class="fa-solid fa-arrow-up"></i>
+           </span>
+         </button>
+        <!-- JS FILE --> 
+         <!-- <script src="script.js"></script> -->
+
+</body>
+</html>
